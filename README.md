@@ -30,6 +30,7 @@
 </li>
 <li><a href="#homeBaseShareLogin">分享和第三方登录</a></li>
 <li><a href="#other_s">Others 其他</a></li>
+<li><a href="#performance_skill">性能分析 Skill</a></li>
 <li><a href="#qidai">期待</a></li>
 </ul>
 </td>
@@ -99,6 +100,12 @@ Email: <a href="mailto:64hp@163.com">64hp@163.com</a>
 <div>
 <img src="https://raw.githubusercontent.com/NJHu/iOSProject/master/images/others.png" width="24%">
 </div>
+
+<h2><a id="performance_skill">性能分析 Skill</a></h2>
+<ul>
+<li>流程文档：<a href="PERFORMANCE_SKILL.md">PERFORMANCE_SKILL.md</a></li>
+<li>内容包含：目标与指标、基线、采样与跟踪、优化与验证、回归与记录。</li>
+</ul>
 
 <h2><a id="qidai">期待</a></h2>
 <ul>
